@@ -16,7 +16,7 @@ const props = withDefaults(defineProps<{
 const { t } = useI18n()
 
 const items = computed(() => props.items
-  ?? (['launch', 'devices', 'free', 'dictionary', 'duration'] as const).map((key) => ({
+  ?? (['launch', 'devices', 'languages', 'free', 'dictionary', 'duration'] as const).map((key) => ({
     q: t(`landing.faq.items.${key}.question`),
     a: t(`landing.faq.items.${key}.answer`),
   })),

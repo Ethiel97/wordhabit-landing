@@ -1,16 +1,17 @@
 <script setup lang="ts">
 const {t} = useI18n()
 
-/** The three learning languages the app ships, with a sample word. */
+/** The learning languages available in the app, with a sample word. */
 const languages = [
   {code: 'EN', name: 'English', colorClass: 'bg-green', word: 'maladaptive', pos: 'adjective'},
   {code: 'FR', name: 'Français', colorClass: 'bg-wh-purple', word: 'palimpseste', pos: 'nom'},
   {code: 'ES', name: 'Español', colorClass: 'bg-wh-orange', word: 'sobremesa', pos: 'sustantivo'},
+  {code: 'DE', name: 'Deutsch', colorClass: 'bg-ink', word: 'Fernweh', pos: 'Substantiv'},
 ] as const
 </script>
 
 <template>
-  <LandingSection id="languages" class="bg-white">
+  <LandingSection id="languages" class="scroll-mt-20 bg-white">
     <div class="mx-auto max-w-[960px]">
       <LandingSectionHeader
           class="mx-auto mb-14 max-w-[800px] max-[880px]:mb-9"
@@ -19,8 +20,8 @@ const languages = [
           :heading-emphasis="t('landing.languages.headingEmphasis')"
       />
 
-      <ul class="grid list-none grid-cols-3 gap-5 max-[880px]:flex max-[880px]:flex-col">
-        <li v-for="lang in languages" :key="lang.code" class="rounded-[20px] border border-line bg-paper px-6 py-[26px]">
+      <ul class="grid list-none grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <li v-for="lang in languages" :key="lang.code" :lang="lang.code.toLowerCase()" class="rounded-[20px] border border-line bg-paper px-6 py-[26px]">
           <span
               :class="['inline-grid h-11 w-11 place-items-center rounded-[14px] text-[15px] font-extrabold text-white', lang.colorClass]"
           >

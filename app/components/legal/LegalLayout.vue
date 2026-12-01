@@ -14,12 +14,12 @@ withDefaults(
   <div class="min-h-screen bg-paper">
     <!-- Not AppNav: its links are anchors into the landing sections, and
          none of them exist on this route. -->
-    <header class="mx-auto flex max-w-[820px] items-center justify-between gap-4 px-6 pt-6">
+    <header lang="en" class="mx-auto flex max-w-[820px] items-center justify-between gap-4 px-6 pt-6">
       <AppLogo to="/" compact/>
       <NuxtLink to="/" class="text-sm text-muted transition-colors duration-150 hover:text-ink">← Back to site</NuxtLink>
     </header>
 
-    <main class="mx-auto max-w-[820px] px-6 pt-14 pb-24">
+    <main lang="en" class="mx-auto max-w-[820px] px-6 pt-14 pb-24">
       <p class="mb-5 inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1.5 text-xs font-semibold text-green-700">
         {{ eyebrow }}
       </p>

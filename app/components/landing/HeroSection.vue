@@ -19,10 +19,13 @@ const heroVariant = useHeroVariant()
       class="mx-auto grid max-w-[1240px] grid-cols-[1fr_0.8fr] items-center gap-14 px-8 pt-16 pb-[88px] max-[880px]:flex max-[880px]:flex-col max-[880px]:gap-10 max-[880px]:px-5 max-[880px]:pt-10 max-[880px]:pb-16 max-[880px]:text-center"
   >
     <div class="max-[880px]:flex max-[880px]:flex-col max-[880px]:items-center">
-      <div class="mb-[22px] inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1.5 text-xs font-semibold text-green-700">
+      <a
+          href="#languages"
+          class="mb-[22px] inline-flex items-center gap-1.5 rounded-full bg-green-100 px-3 py-1.5 text-xs font-semibold text-green-700 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-700"
+      >
         <span class="inline-block h-1.5 w-1.5 rounded-full bg-green"/>
-        {{ t('landing.launch.nowOnPlay') }}
-      </div>
+        {{ t('landing.launch.germanAvailable') }}
+      </a>
 
       <h1 class="max-w-[11.5em] text-balance font-display text-[clamp(40px,5.4vw,60px)] font-extrabold leading-[0.95] tracking-[-0.03em]">
         {{ t(`landing.launch.heroes.${heroVariant}.first`) }}

@@ -17,7 +17,7 @@ const {t} = useI18n()
       </div>
 
       <!-- Links -->
-      <div class="flex gap-6 text-sm [&_a]:text-white/60 [&_a]:transition-colors [&_a]:duration-150 [&_a:hover]:text-white">
+      <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm [&_a]:text-white/60 [&_a]:transition-colors [&_a]:duration-150 [&_a:hover]:text-white">
         <a href="#">Twitter</a>
         <a href="#">Instagram</a>
         <NuxtLink to="/support">{{ t('footer.support') }}</NuxtLink>

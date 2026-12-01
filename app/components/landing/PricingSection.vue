@@ -8,6 +8,7 @@ const {t} = useI18n()
  * before subscribing.
  */
 const rows = [
+  {key: 'chooseLanguage', free: true},
   {key: 'dailyWord', free: true},
   {key: 'flashcards', free: true},
   {key: 'mastery', free: true},
