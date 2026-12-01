@@ -3,7 +3,8 @@
     "selector": "Choose language",
     "en": "English",
     "fr": "Français",
-    "es": "Español"
+    "es": "Español",
+    "de": "Deutsch"
   },
   "seo": {
     "default": {
@@ -12,9 +13,10 @@
     },
     "home": {
       "title": "Wordhabit — Master a new word every day",
-      "description": "Wordhabit turns vocabulary into a daily ritual. Flashcards, quizzes, and streaks designed to make words stick — for real.",
-      "ogDescription": "Build a lasting vocabulary habit with daily words, flashcards, and streaks designed to make words stick.",
-      "twitterDescription": "Learn better words daily with spaced repetition and flashcards that are actually fun to use."
+      "description": "Build your vocabulary in English, French, Spanish or German. Learn a word a day and remember it with flashcards, quizzes and spaced review.",
+      "ogDescription": "One word a day in English, French, Spanish or German. Keep it for life with flashcards, quizzes and spaced review.",
+      "twitterDescription": "Build your vocabulary in English, French, Spanish or German, one word a day.",
+      "ogImageAlt": "Wordhabit’s home screen and the four learning languages: English, French, Spanish and German."
     }
   },
   "landing": {
@@ -69,6 +71,7 @@
         "badge": "Optional"
       },
       "rows": {
+        "chooseLanguage": "One learning language of your choice",
         "dailyWord": "The word of the day, every day",
         "flashcards": "Flashcards and spaced review",
         "mastery": "Mastery quiz",
@@ -90,6 +93,10 @@
         "devices": {
           "question": "Will it work on my phone?",
           "answer": "Yes. Wordhabit works on Android and iPhone."
+        },
+        "languages": {
+          "question": "Which languages can I learn?",
+          "answer": "Choose English, French, Spanish or German. Any one of the four is available for free. Wordhabit Pro lets you keep separate learning profiles for several languages at once."
         },
         "free": {
           "question": "Is Wordhabit really free?",
@@ -124,7 +131,7 @@
       }
     },
     "launch": {
-      "nowOnPlay": "Now on Google Play and the App Store",
+      "germanAvailable": "German is now available",
       "navCta": "Get the app",
       "comingSoon": "Available now",
       "playAria": "Get Wordhabit on Google Play",
@@ -133,7 +140,7 @@
       "freeForever": "Free. The word of the day, flashcards and mastery will stay free forever.",
       "iphoneHint": "On iPhone?",
       "iphoneHintLink": "Download Wordhabit on the App Store →",
-      "finalSub": "It takes five minutes. It stays for life.",
+      "finalSub": "Pick your language and learn your first word in five minutes.",
       "iosCaptureLabel": "On iPhone? Download Wordhabit on the App Store.",
       "heroes": {
         "a": {
@@ -166,7 +173,7 @@
       "lineThreeEmphasis": "365 words you actually use."
     },
     "languages": {
-      "eyebrow": "Three languages",
+      "eyebrow": "Four languages",
       "headingFirst": "Pick a language.",
       "headingEmphasis": "Or deepen your own.",
       "ownLanguage": "Plenty of words you don’t know yet exist in your own language. Pick the one you already speak and enrich it, one day at a time."
@@ -181,7 +188,8 @@
     "languages": {
       "en": "English",
       "fr": "French",
-      "es": "Spanish"
+      "es": "Spanish",
+      "de": "German"
     },
     "tagline": {
       "first": "One word a day.",
@@ -244,7 +252,7 @@
         },
         "languages": {
           "title": "Several languages at once",
-          "body": "English, French and Spanish, each with its own word of the day, its own streak and its own progress."
+          "body": "English, French, Spanish and German, each with its own word of the day, its own streak and its own progress."
         },
         "streakRepair": {
           "title": "Streak repair",

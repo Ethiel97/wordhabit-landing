@@ -3,7 +3,8 @@
     "selector": "Choisir la langue",
     "en": "English",
     "fr": "Français",
-    "es": "Español"
+    "es": "Español",
+    "de": "Deutsch"
   },
   "seo": {
     "default": {
@@ -12,9 +13,10 @@
     },
     "home": {
       "title": "Wordhabit — Maîtrisez un nouveau mot chaque jour",
-      "description": "Wordhabit transforme le vocabulaire en rituel quotidien. Des flashcards, des quiz et des séries conçus pour retenir les mots durablement.",
-      "ogDescription": "Construisez un vocabulaire durable avec des mots quotidiens, des flashcards et des séries conçus pour ancrer chaque mot.",
-      "twitterDescription": "Apprenez de nouveaux mots chaque jour grâce à la répétition espacée et à des flashcards vraiment agréables à utiliser."
+      "description": "Enrichissez votre vocabulaire en anglais, en français, en espagnol ou en allemand. Un mot par jour, avec des flashcards, des quiz et des révisions espacées.",
+      "ogDescription": "Un mot par jour en anglais, en français, en espagnol ou en allemand. Retenez-le grâce aux flashcards, aux quiz et aux révisions espacées.",
+      "twitterDescription": "Enrichissez votre vocabulaire en anglais, en français, en espagnol ou en allemand, un mot par jour.",
+      "ogImageAlt": "L’écran d’accueil de Wordhabit et les quatre langues à apprendre : anglais, français, espagnol et allemand."
     }
   },
   "landing": {
@@ -69,6 +71,7 @@
         "badge": "Optionnel"
       },
       "rows": {
+        "chooseLanguage": "Une langue d’apprentissage au choix",
         "dailyWord": "Le mot du jour, chaque jour",
         "flashcards": "Flashcards et révision espacée",
         "mastery": "Quiz de maîtrise",
@@ -90,6 +93,10 @@
         "devices": {
           "question": "Est-ce que ça marche sur mon téléphone ?",
           "answer": "Oui. Wordhabit fonctionne sur Android et iPhone."
+        },
+        "languages": {
+          "question": "Quelles langues puis-je apprendre ?",
+          "answer": "Choisissez l’anglais, le français, l’espagnol ou l’allemand. Chacune des quatre langues est accessible gratuitement. Avec Wordhabit Pro, vous pouvez apprendre plusieurs langues à la fois et garder un profil distinct pour chacune."
         },
         "free": {
           "question": "Wordhabit est-il vraiment gratuit ?",
@@ -124,7 +131,7 @@
       }
     },
     "launch": {
-      "nowOnPlay": "Disponible sur Google Play et l’App Store",
+      "germanAvailable": "L’allemand est maintenant disponible",
       "navCta": "Obtenir l’app",
       "comingSoon": "Disponible maintenant",
       "playAria": "Obtenir Wordhabit sur Google Play",
@@ -133,7 +140,7 @@
       "freeForever": "Gratuit. Le mot du jour, les flashcards et la maîtrise le resteront pour toujours.",
       "iphoneHint": "Sur iPhone ?",
       "iphoneHintLink": "Télécharger Wordhabit dans l’App Store →",
-      "finalSub": "Cinq minutes par jour. Un mot gardé pour la vie.",
+      "finalSub": "Choisissez votre langue et apprenez votre premier mot en cinq minutes.",
       "iosCaptureLabel": "Sur iPhone ? Téléchargez Wordhabit dans l’App Store.",
       "heroes": {
         "a": {
@@ -166,7 +173,7 @@
       "lineThreeEmphasis": "365 mots que vous utilisez vraiment."
     },
     "languages": {
-      "eyebrow": "Trois langues",
+      "eyebrow": "Quatre langues",
       "headingFirst": "Choisissez une langue.",
       "headingEmphasis": "Ou enrichissez la vôtre.",
       "ownLanguage": "Beaucoup de mots que vous ne connaissez pas encore existent dans votre propre langue. Choisissez celle que vous parlez déjà et enrichissez-la, un jour à la fois."
@@ -181,7 +188,8 @@
     "languages": {
       "en": "Anglais",
       "fr": "Français",
-      "es": "Espagnol"
+      "es": "Espagnol",
+      "de": "Allemand"
     },
     "tagline": {
       "first": "Un mot par jour.",
@@ -244,7 +252,7 @@
         },
         "languages": {
           "title": "Plusieurs langues à la fois",
-          "body": "Anglais, français et espagnol, chacun avec son mot du jour, sa série et sa progression."
+          "body": "Anglais, français, espagnol et allemand, chacun avec son mot du jour, sa série et sa progression."
         },
         "streakRepair": {
           "title": "Réparation de série",

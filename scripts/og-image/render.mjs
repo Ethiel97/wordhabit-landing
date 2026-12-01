@@ -1,6 +1,6 @@
 // Renders template.html to the site's Open Graph image (1200x630 PNG).
 //
-//   node scripts/og-image/render.mjs [output]   (default public/og-image-v3.png)
+//   node scripts/og-image/render.mjs [output]   (default public/og-image-v4.png)
 //
 // Needs Google Chrome (override the binary with CHROME_PATH) and network
 // access for the Google Fonts the template loads. When the image changes,
@@ -15,7 +15,7 @@ import {fileURLToPath, pathToFileURL} from 'node:url'
 
 const here = dirname(fileURLToPath(import.meta.url))
 const root = resolve(here, '../..')
-const output = resolve(root, process.argv[2] ?? 'public/og-image-v3.png')
+const output = resolve(root, process.argv[2] ?? 'public/og-image-v4.png')
 const chrome = process.env.CHROME_PATH
   ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
 

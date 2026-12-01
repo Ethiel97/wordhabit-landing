@@ -1,0 +1,316 @@
+{
+  "languages": {
+    "selector": "Sprache wählen",
+    "en": "English",
+    "fr": "Français",
+    "es": "Español",
+    "de": "Deutsch"
+  },
+  "seo": {
+    "default": {
+      "title": "Wordhabit – Jeden Tag ein neues Wort",
+      "description": "Erweitere deinen Wortschatz mit einem Wort pro Tag, Karteikarten und gezielten Wiederholungen."
+    },
+    "home": {
+      "title": "Wordhabit – Jeden Tag ein neues Wort",
+      "description": "Erweitere deinen Wortschatz auf Englisch, Französisch, Spanisch oder Deutsch. Lerne täglich ein Wort mit Karteikarten, Quiz und gezielten Wiederholungen.",
+      "ogDescription": "Ein Wort pro Tag auf Englisch, Französisch, Spanisch oder Deutsch. Behalte es mit Karteikarten, Quiz und gezielten Wiederholungen.",
+      "twitterDescription": "Erweitere deinen Wortschatz auf Englisch, Französisch, Spanisch oder Deutsch. Ein Wort pro Tag.",
+      "ogImageAlt": "Der Startbildschirm von Wordhabit und die vier Lernsprachen: Englisch, Französisch, Spanisch und Deutsch."
+    }
+  },
+  "landing": {
+    "nav": {
+      "features": "Funktionen",
+      "howItWorks": "So geht’s",
+      "pricing": "Preise",
+      "faq": "FAQ",
+      "joinWaitlist": "Auf die Warteliste",
+      "toggle": "Navigation öffnen oder schließen",
+      "menu": "Menü",
+      "mobile": "Mobile Navigation",
+      "why": "Warum ein Wort?",
+      "languages": "Sprachen"
+    },
+    "howItWorks": {
+      "eyebrow": "So geht’s",
+      "headingFirst": "Vier Schritte.",
+      "headingEmphasis": "Fünf Minuten.",
+      "steps": {
+        "discover": {
+          "title": "Entdecken",
+          "description": "Entdecke das Wort des Tages mit Bedeutung, Aussprache und einem Beispiel."
+        },
+        "practice": {
+          "title": "Üben",
+          "description": "Übe mit Karteikarten, bis dir das Wort vertraut ist."
+        },
+        "master": {
+          "title": "Anwenden",
+          "description": "Zeig in einem kurzen Quiz, wie du das Wort verwendest."
+        },
+        "review": {
+          "title": "Wiederholen",
+          "description": "Das Wort kommt kurz bevor du es vergessen würdest wieder dran."
+        }
+      }
+    },
+    "pricing": {
+      "eyebrow": "Preise",
+      "headingFirst": "Dein tägliches Lernen",
+      "headingEmphasis": "bleibt kostenlos.",
+      "description": "Das Wort des Tages, Karteikarten und das Übungsquiz bleiben kostenlos. Pro bietet zusätzliche Funktionen. Den aktuellen Preis siehst du in der App.",
+      "free": {
+        "name": "Gratis",
+        "tagline": "Alles für deine tägliche Lernroutine.",
+        "badge": "Dauerhaft gratis"
+      },
+      "pro": {
+        "name": "Wordhabit Pro",
+        "tagline": "Für alle, die mehrere Sprachen lernen möchten.",
+        "badge": "Optional"
+      },
+      "rows": {
+        "chooseLanguage": "Eine Lernsprache deiner Wahl",
+        "dailyWord": "Jeden Tag ein neues Wort",
+        "flashcards": "Karteikarten und verteilte Wiederholung",
+        "mastery": "Übungsquiz",
+        "quizModes": "Zusätzliche Quizmodi (Alltag, Tempo)",
+        "languages": "Mehrere Sprachen gleichzeitig",
+        "streakRepair": "Serie reparieren"
+      },
+      "priceNote": "Die Preise variieren je nach Land. Du siehst deinen Preis in der App, bevor du ein Abo abschließt."
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "headingFirst": "Noch Fragen?",
+      "headingEmphasis": "Hier sind die Antworten.",
+      "items": {
+        "launch": {
+          "question": "Ist Wordhabit schon verfügbar?",
+          "answer": "Ja. Du findest Wordhabit bei Google Play und im App Store."
+        },
+        "devices": {
+          "question": "Funktioniert Wordhabit auf meinem Handy?",
+          "answer": "Ja. Wordhabit läuft auf Android und iPhone."
+        },
+        "languages": {
+          "question": "Welche Sprachen kann ich lernen?",
+          "answer": "Wähle Englisch, Französisch, Spanisch oder Deutsch. Jede der vier Sprachen kannst du kostenlos lernen. Mit Wordhabit Pro kannst du mehrere Sprachen gleichzeitig lernen und für jede ein eigenes Lernprofil führen."
+        },
+        "free": {
+          "question": "Ist Wordhabit wirklich kostenlos?",
+          "answer": "Ja. Das Wort des Tages, Karteikarten und das Übungsquiz bleiben kostenlos. Pro ist optional und bietet zusätzliche Quizmodi, mehrere Sprachen gleichzeitig und die Möglichkeit, deine Serie zu reparieren."
+        },
+        "dictionary": {
+          "question": "Was unterscheidet Wordhabit von einem Wörterbuch?",
+          "answer": "Im Wörterbuch schlägst du nach. Bei Wordhabit helfen dir Beispiele, Quiz und gezielte Wiederholungen, Wörter langfristig zu behalten und selbst zu verwenden."
+        },
+        "duration": {
+          "question": "Wie lange dauert eine Lerneinheit?",
+          "answer": "Etwa fünf Minuten. Entdecke ein Wort, übe mit Karteikarten und wende es im Quiz an. Ein paar Tage später kommt es zur Wiederholung zurück."
+        }
+      }
+    },
+    "finalCta": {
+      "headingFirst": "Mach es zur Gewohnheit.",
+      "headingLast": "Erweitere deinen Wortschatz.",
+      "description": "Schließ dich {count} Wortfans auf der Warteliste an. Zum Start erhältst du 50 % Rabatt auf Premium."
+    },
+    "waitlist": {
+      "placeholder": "du{'@'}beispiel.de",
+      "emailLabel": "E-Mail-Adresse",
+      "joining": "Wird gespeichert …",
+      "join": "Benachrichtige mich",
+      "successTitle": "Du stehst auf der iOS-Warteliste!",
+      "successMessage": "Wir schreiben dir, sobald Wordhabit im App Store erscheint.",
+      "errors": {
+        "invalidEmail": "Gib bitte eine gültige E-Mail-Adresse ein.",
+        "alreadyJoined": "Diese E-Mail-Adresse steht bereits auf der Warteliste.",
+        "generic": "Das hat nicht geklappt. Versuch es bitte erneut."
+      }
+    },
+    "launch": {
+      "germanAvailable": "Deutsch ist jetzt verfügbar",
+      "navCta": "App holen",
+      "getOn": "Jetzt bei",
+      "googlePlay": "Google Play",
+      "downloadOn": "Laden im",
+      "appStore": "App Store",
+      "comingSoon": "Jetzt verfügbar",
+      "playAria": "Wordhabit bei Google Play herunterladen",
+      "appStoreAria": "Wordhabit im App Store herunterladen",
+      "screenshotAlt": "Der Startbildschirm von Wordhabit mit dem Wort des Tages und den täglichen Lernschritten",
+      "freeForever": "Das Wort des Tages, Karteikarten und das Übungsquiz bleiben kostenlos.",
+      "iphoneHint": "Auf dem iPhone?",
+      "iphoneHintLink": "Wordhabit im App Store laden →",
+      "finalSub": "Wähle deine Sprache und lerne dein erstes Wort in fünf Minuten.",
+      "iosCaptureLabel": "Auf dem iPhone? Lade Wordhabit im App Store.",
+      "heroes": {
+        "a": {
+          "first": "Zehn Wörter bis Freitag vergessen.",
+          "emphasis": "Oder eins",
+          "last": "fürs Leben behalten.",
+          "description": "Mit Wordhabit lernst du täglich ein Wort. Entdecke es, übe es, wende es an und wiederhole es später. So bleibt es im Gedächtnis."
+        },
+        "b": {
+          "first": "Dein",
+          "emphasis": "Fünf-Minuten-Ritual",
+          "last": "für den Morgen.",
+          "description": "Ein Wort zum Kaffee. Drei kleine Schritte, eine Serie, die dich dranbleiben lässt, und morgen wartet das nächste Wort."
+        },
+        "c": {
+          "first": "Lerne ein Wort.",
+          "emphasis": "Behalte es",
+          "last": "für immer.",
+          "description": "Gezielte Wiederholungen bringen das Wort genau dann zurück, wenn du es fast vergessen hättest. So kannst du es bald selbst verwenden."
+        }
+      }
+    },
+    "manifesto": {
+      "eyebrow": "Warum nur ein Wort?",
+      "lineOne": "Viele Apps jagen dich durch zehn Wörter pro Tag. Bis Freitag sind sie wieder vergessen.",
+      "lineTwoFirst": "Bei uns lernst du",
+      "lineTwoEmphasis": "ein einziges Wort",
+      "lineTwoLast": "und hast genug Zeit, es dir wirklich anzueignen.",
+      "lineThreeFirst": "In einem Jahr sind das",
+      "lineThreeEmphasis": "365 Wörter, die du tatsächlich verwendest."
+    },
+    "languages": {
+      "eyebrow": "Vier Sprachen",
+      "headingFirst": "Wähle eine Sprache.",
+      "headingEmphasis": "Oder vertiefe deine eigene.",
+      "ownLanguage": "Auch in deiner eigenen Sprache gibt es noch viel zu entdecken. Erweitere den Wortschatz in der Sprache, die du schon sprichst, ein Wort nach dem anderen."
+    }
+  },
+  "sharedWord": {
+    "origin": "Wort des Tages · Wordhabit",
+    "ogEyebrow": "Wort des Tages",
+    "ogAlt": "Wordhabit-Karte für {term}",
+    "ogCta": "Mit Wordhabit lernen",
+    "seoSuffix": "Lerne das Wort im Kontext und behalte es langfristig mit täglichen Übungen in Wordhabit.",
+    "languages": {
+      "en": "Englisch",
+      "fr": "Französisch",
+      "es": "Spanisch",
+      "de": "Deutsch"
+    },
+    "tagline": {
+      "first": "Ein Wort pro Tag.",
+      "emphasis": "Richtig verstanden.",
+      "last": "Fürs Leben behalten."
+    },
+    "subtitle": "Hol dir die kostenlose App und mach das Lernen zur Gewohnheit.",
+    "store": {
+      "getOn": "Jetzt bei",
+      "googlePlay": "Google Play",
+      "downloadOn": "Laden im",
+      "appStore": "App Store",
+      "comingSoon": "Demnächst"
+    },
+    "free": "Kostenlos · Ohne Anmeldung",
+    "notFound": {
+      "title": "Dieses Wort ist ausgeflogen.",
+      "message": "Der Link ist möglicherweise abgelaufen. In der App wartet jeden Tag ein neues Wort auf dich.",
+      "home": "Zu wordhabit.app"
+    },
+    "partOfSpeech": {
+      "noun": "Substantiv",
+      "verb": "Verb",
+      "adjective": "Adjektiv",
+      "adverb": "Adverb",
+      "expression": "Ausdruck",
+      "other": "Wort"
+    },
+    "aria": {
+      "notFound": "Wort nicht gefunden",
+      "sharedWord": "Geteiltes Wort",
+      "mascot": "Wordhabit-Maskottchen",
+      "googlePlay": "Bei Google Play herunterladen",
+      "appStore": "Im App Store herunterladen"
+    }
+  },
+  "pro": {
+    "seo": {
+      "title": "Wordhabit Pro – Mehr Sprachen, mehr Übungen",
+      "description": "Teste Wordhabit Pro sieben Tage kostenlos: zusätzliche Quizmodi, mehrere Sprachen gleichzeitig und Serienreparatur. Das Wort des Tages bleibt kostenlos."
+    },
+    "nav": {
+      "back": "← Zurück zur Startseite"
+    },
+    "hero": {
+      "eyebrow": "Wordhabit Pro · 7 Tage gratis",
+      "headingFirst": "Lerne weiter.",
+      "headingEmphasis": "In mehreren Sprachen.",
+      "description": "Das Wort des Tages bleibt kostenlos. Mit Pro kannst du mehrere Sprachen gleichzeitig lernen, weitere Quizmodi nutzen und deine Serie nach einem verpassten Tag reparieren.",
+      "trialNote": "Teste Pro sieben Tage kostenlos in der App. Du kannst jederzeit kündigen und kostenlos weiterlernen.",
+      "cardBadge": "Premium",
+      "cardTitle": "Alles aus dem Gratisplan, plus",
+      "cardTrial": "7 Tage kostenlos, danach gilt der Preis in der App"
+    },
+    "features": {
+      "eyebrow": "Das bietet Pro",
+      "headingFirst": "Drei Extras.",
+      "headingEmphasis": "Für dein tägliches Lernen.",
+      "description": "Übe auf neue Arten, führe mehrere Lernprofile und bleib auch nach einem verpassten Tag dran.",
+      "items": {
+        "quizModes": {
+          "title": "Alltags- und Tempoquiz",
+          "body": "Verwende das Wort in einer Alltagssituation oder übe gegen die Uhr. So kannst du das Gelernte zusätzlich zum Übungsquiz festigen."
+        },
+        "languages": {
+          "title": "Mehrere Sprachen gleichzeitig",
+          "body": "Englisch, Französisch, Spanisch und Deutsch, jeweils mit einem eigenen Wort des Tages, einer eigenen Serie und einem eigenen Lernfortschritt."
+        },
+        "streakRepair": {
+          "title": "Serie reparieren",
+          "body": "Du hast einen Tag verpasst? Repariere deine Serie und lerne weiter."
+        }
+      }
+    },
+    "trial": {
+      "eyebrow": "Kostenlose Testphase",
+      "headingFirst": "Sieben Tage.",
+      "headingEmphasis": "Ohne Kosten.",
+      "steps": {
+        "one": {
+          "title": "App holen",
+          "body": "Installiere Wordhabit oder öffne die App, falls du sie schon hast."
+        },
+        "two": {
+          "title": "Pro im Profil öffnen",
+          "body": "Tippe oben in deinem Profil auf die Pro-Karte. Dort siehst du die verfügbaren Abos und den Preis für dein Land."
+        },
+        "three": {
+          "title": "7 kostenlose Tage starten",
+          "body": "Vor dem achten Tag wird nichts berechnet. Du kannst jederzeit in deinem Store-Konto kündigen."
+        }
+      }
+    },
+    "faq": {
+      "eyebrow": "Fragen zu Pro",
+      "headingFirst": "Bevor du startest,",
+      "headingEmphasis": "hier sind die Antworten.",
+      "items": {
+        "after": {
+          "question": "Was passiert nach den sieben Tagen?",
+          "answer": "Dein gewähltes Abo beginnt zu dem Preis, den du vor dem Abschluss in der App gesehen hast. Kündigst du vor dem achten Tag, zahlst du nichts."
+        },
+        "cancel": {
+          "question": "Kann ich kündigen?",
+          "answer": "Ja, jederzeit in deinen Abos bei Google Play oder im App Store. Pro bleibt bis zum Ende des bezahlten Zeitraums aktiv."
+        },
+        "free": {
+          "question": "Kann ich ohne Pro weiterlernen?",
+          "answer": "Ja. Das Wort des Tages, Karteikarten und das Übungsquiz bleiben kostenlos."
+        }
+      }
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 · Für alle, die Wörter lieben.",
+    "support": "Hilfe (Englisch)",
+    "privacy": "Datenschutz (Englisch)",
+    "terms": "Nutzungsbedingungen (Englisch)"
+  }
+}

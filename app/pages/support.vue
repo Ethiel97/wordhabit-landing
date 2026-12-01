@@ -15,7 +15,7 @@ useHead({
   <LegalLayout
     eyebrow="Support"
     title="Help & support"
-    updated-on="6 August 2026"
+    updated-on="30 November 2026"
     summary="A real person reads every message. Most questions are answered below — if yours is not, write to us and you will hear back."
   >
     <h2>Contact us</h2>
@@ -30,6 +30,13 @@ useHead({
     </p>
 
     <h2>The daily word</h2>
+
+    <h3>How do I start learning German?</h3>
+    <p>
+      Choose German during setup or under <strong>Profile → Language &amp; level</strong>.
+      You can learn German with the free plan. With Wordhabit Pro, you can
+      keep separate learning profiles for several languages at once.
+    </p>
 
     <h3>Why only one word a day?</h3>
     <p>
