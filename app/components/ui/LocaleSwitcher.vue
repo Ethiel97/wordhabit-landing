@@ -15,7 +15,8 @@ const options = computed(() => locales.value.map((item) => {
 
 async function changeLocale(event: Event) {
   const target = event.target as HTMLSelectElement
-  await setLocale(target.value as 'en' | 'fr' | 'es')
+  const selected = options.value.find(({ code }) => code === target.value)
+  if (selected) await setLocale(selected.code)
 }
 </script>
 

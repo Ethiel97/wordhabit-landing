@@ -3,7 +3,8 @@
     "selector": "Elegir idioma",
     "en": "English",
     "fr": "Français",
-    "es": "Español"
+    "es": "Español",
+    "de": "Deutsch"
   },
   "seo": {
     "default": {
@@ -12,9 +13,10 @@
     },
     "home": {
       "title": "Wordhabit — Domina una palabra nueva cada día",
-      "description": "Wordhabit convierte el vocabulario en un ritual diario. Tarjetas, cuestionarios y rachas pensados para que las palabras se queden contigo.",
-      "ogDescription": "Crea un hábito de vocabulario duradero con palabras diarias, tarjetas y rachas pensadas para que recuerdes de verdad.",
-      "twitterDescription": "Aprende mejores palabras cada día con repetición espaciada y tarjetas que da gusto usar."
+      "description": "Amplía tu vocabulario en inglés, francés, español o alemán. Aprende una palabra al día con tarjetas, cuestionarios y repaso espaciado.",
+      "ogDescription": "Una palabra al día en inglés, francés, español o alemán. Recuérdala con tarjetas, cuestionarios y repaso espaciado.",
+      "twitterDescription": "Amplía tu vocabulario en inglés, francés, español o alemán, una palabra al día.",
+      "ogImageAlt": "La pantalla de inicio de Wordhabit y los cuatro idiomas disponibles: inglés, francés, español y alemán."
     }
   },
   "landing": {
@@ -69,6 +71,7 @@
         "badge": "Opcional"
       },
       "rows": {
+        "chooseLanguage": "Un idioma de aprendizaje a elegir",
         "dailyWord": "La palabra del día, cada día",
         "flashcards": "Tarjetas y repaso espaciado",
         "mastery": "Cuestionario de dominio",
@@ -90,6 +93,10 @@
         "devices": {
           "question": "¿Funciona en mi teléfono?",
           "answer": "Sí. Wordhabit funciona en Android y iPhone."
+        },
+        "languages": {
+          "question": "¿Qué idiomas puedo aprender?",
+          "answer": "Elige inglés, francés, español o alemán. Puedes aprender cualquiera de los cuatro gratis. Con Wordhabit Pro puedes tener perfiles de aprendizaje separados para varios idiomas a la vez."
         },
         "free": {
           "question": "¿Wordhabit es realmente gratis?",
@@ -124,7 +131,7 @@
       }
     },
     "launch": {
-      "nowOnPlay": "Ya en Google Play y en la App Store",
+      "germanAvailable": "El alemán ya está disponible",
       "navCta": "Descargar la app",
       "getOn": "Disponible en",
       "googlePlay": "Google Play",
@@ -137,7 +144,7 @@
       "freeForever": "Gratis. La palabra del día, las tarjetas y el dominio seguirán siendo gratis para siempre.",
       "iphoneHint": "¿Tienes iPhone?",
       "iphoneHintLink": "Descargar Wordhabit en la App Store →",
-      "finalSub": "Cinco minutos al día. Una palabra para toda la vida.",
+      "finalSub": "Elige tu idioma y aprende tu primera palabra en cinco minutos.",
       "iosCaptureLabel": "¿Tienes iPhone? Descarga Wordhabit en la App Store.",
       "heroes": {
         "a": {
@@ -170,7 +177,7 @@
       "lineThreeEmphasis": "365 palabras que de verdad usas."
     },
     "languages": {
-      "eyebrow": "Tres idiomas",
+      "eyebrow": "Cuatro idiomas",
       "headingFirst": "Elige un idioma.",
       "headingEmphasis": "O profundiza en el tuyo.",
       "ownLanguage": "Existen muchas palabras que aún no conoces en tu propio idioma. Elige el que ya hablas y enriquécelo, un día a la vez."
@@ -185,7 +192,8 @@
     "languages": {
       "en": "Inglés",
       "fr": "Francés",
-      "es": "Español"
+      "es": "Español",
+      "de": "Alemán"
     },
     "tagline": {
       "first": "Una palabra al día.",
@@ -252,7 +260,7 @@
         },
         "languages": {
           "title": "Varios idiomas a la vez",
-          "body": "Inglés, francés y español, cada uno con su palabra del día, su racha y su progreso."
+          "body": "Inglés, francés, español y alemán, cada uno con su palabra del día, su racha y su progreso."
         },
         "streakRepair": {
           "title": "Reparación de racha",
