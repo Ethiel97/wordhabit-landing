@@ -1,0 +1,290 @@
+{
+  "week": 4,
+  "campaign": "anglais_fr",
+  "startDate": "2026-12-08",
+  "publishTimeUtc": "13:00",
+  "linkPlacement": "caption",
+  "posts": [
+    {
+      "day": 1,
+      "slug": "expressions-2",
+      "series": "Expressions idiomatiques",
+      "hashtags": "#anglais #expressions #vocabulaire #wordhabit",
+      "caption": "Faire d’une pierre deux coups, mettre le doigt dessus… L’anglais a aussi ses images 🎯\n\nVoici 5 expressions très courantes, avec leur sens, un exemple et leur équivalent en français 👆\n\n💬 À toi : laquelle vas-tu utiliser cette semaine ? Écris une phrase avec elle en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Expressions idiomatiques",
+          "title": "5 expressions anglaises à placer *cette semaine*",
+          "subtitle": "Leur sens, un exemple et leur équivalent en français.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Kill two birds with one stone",
+          "meaning": "Obtenir deux résultats d’un coup. D’une pierre deux coups.",
+          "example": "Let’s meet at the market and kill two birds with one stone.",
+          "translation": "Retrouvons-nous au marché, on fera d’une pierre deux coups."
+        },
+        {
+          "type": "phrase",
+          "phrase": "The ball is in your court",
+          "meaning": "C’est à toi de décider. La balle est dans ton camp.",
+          "example": "I’ve sent my offer. The ball is in your court now.",
+          "translation": "J’ai envoyé mon offre. La balle est dans ton camp maintenant."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Hit the nail on the head",
+          "meaning": "Viser juste. Mettre le doigt dessus.",
+          "example": "Fatou hit the nail on the head: the price is too high.",
+          "translation": "Fatou a mis le doigt dessus : le prix est trop élevé."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Better late than never",
+          "meaning": "Mieux vaut tard que jamais. Même sens qu’en français.",
+          "example": "You finally replied! Better late than never.",
+          "translation": "Tu as enfin répondu ! Mieux vaut tard que jamais."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Bite off more than you can chew",
+          "meaning": "Trop en entreprendre. Avoir les yeux plus gros que le ventre.",
+          "example": "With three projects at once, Yao bit off more than he could chew.",
+          "translation": "Avec trois projets à la fois, Yao a eu les yeux plus gros que le ventre."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Laquelle vas-tu placer ?",
+          "body": "Écris en commentaire une phrase en anglais avec l’expression de ton choix.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "slug": "make-a-mistake",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #vocabulaire #wordhabit",
+      "caption": "Quiz du jour ✍️\n\nComment dit-on « faire une erreur » en anglais ?\nA. Do a mistake.\nB. Make a mistake.\nC. Take a mistake.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, make a mistake. On « fait » une erreur en français, mais l’anglais dit make a mistake ; do a mistake est un calque, et take a mistake n’existe pas.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Comment dit-on « faire une erreur » en anglais ?",
+          "options": [
+            "Do a mistake.",
+            "Make a mistake.",
+            "Take a mistake."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "slug": "im-bored",
+      "series": "Erreurs fréquentes",
+      "hashtags": "#anglais #grammaire #apprendrelanglais #wordhabit",
+      "caption": "Tu dis « I am boring » pour dire que tu t’ennuies ? Attention : en anglais, ça veut dire « je suis ennuyeux » 🙂\n\nPour ce que tu ressens, c’est -ed : I am bored.\nPour ce qui provoque ce sentiment, c’est -ing : this film is boring.\n\nEt voici 4 autres paires à ne plus confondre 👆\n\n💬 À toi : corrige cette phrase en commentaire.\n« I am very interesting in English. »",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Erreur fréquente",
+          "title": "Arrête de dire ~« I am boring »~",
+          "subtitle": "Sauf si tu veux dire que tu es ennuyeux. Voici la règle *-ed* / *-ing*, et 4 paires à retenir.",
+          "ara": "curious"
+        },
+        {
+          "type": "fix",
+          "label": "La règle",
+          "wrong": "I am boring.",
+          "right": "I am bored.",
+          "note": "*-ed* : ce que tu ressens. *-ing* : ce qui provoque ce sentiment. *I am boring* veut dire « je suis ennuyeux »."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Tired / tiring",
+          "meaning": "Fatigué / fatigant.",
+          "example": "After a tiring day, Amina is tired.",
+          "translation": "Après une journée fatigante, Amina est fatiguée."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Interested / interesting",
+          "meaning": "Intéressé / intéressant.",
+          "example": "Kofi is interested in history. He finds it interesting.",
+          "translation": "Kofi s’intéresse à l’histoire. Il la trouve intéressante."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Excited / exciting",
+          "meaning": "Enthousiaste, impatient / passionnant.",
+          "example": "The match was exciting, and the fans were so excited.",
+          "translation": "Le match était passionnant, et les supporters étaient enthousiastes."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Confused / confusing",
+          "meaning": "Perdu, désorienté / déroutant.",
+          "example": "The instructions were confusing, so Yao was confused.",
+          "translation": "Les consignes étaient déroutantes, alors Yao était perdu."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Corrige cette phrase",
+          "body": "Écris la bonne version en commentaire :\n« ~I am very interesting in English.~ »",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "slug": "never-mind",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #expressions #wordhabit",
+      "caption": "Quiz du jour 🤷\n\nQue veut dire « Never mind » ?\nA. Laisse tomber, pas grave.\nB. Ça ne me dérange pas.\nC. Je n’y pense jamais.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : A, laisse tomber, ce n’est pas grave. Never mind ne parle pas de « jamais » ; et « ça ne me dérange pas » se dit I don’t mind.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Que veut dire « Never mind » ?",
+          "options": [
+            "Laisse tomber, pas grave.",
+            "Ça ne me dérange pas.",
+            "Je n’y pense jamais."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "slug": "faux-amis-3",
+      "series": "Faux amis",
+      "hashtags": "#anglais #fauxamis #vocabulaire #wordhabit",
+      "caption": "Ils ressemblent au français, mais ils ne veulent pas dire la même chose 👀\n\nAttend ≠ attendre\nSympathetic ≠ sympathique\nLocation ≠ location\nJourney ≠ journée\nFabric ≠ fabrique\n\nLe vrai sens de chacun est dans le post 👆\n\n💬 À toi : lequel te piégeait ? Écris une phrase en anglais avec lui en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Faux amis",
+          "title": "5 nouveaux faux amis à *démasquer*",
+          "subtitle": "Ils ressemblent au français. Leur sens, lui, est différent.",
+          "ara": "curious"
+        },
+        {
+          "type": "falsefriend",
+          "word": "Attend",
+          "notWord": "attendre",
+          "meaning": "Assister à, être présent à.",
+          "trap": "Attendre se dit *to wait*.",
+          "example": "Kofi attended the meeting yesterday.",
+          "translation": "Kofi a assisté à la réunion hier."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Sympathetic",
+          "notWord": "sympathique",
+          "meaning": "Compatissant. Compréhensif.",
+          "trap": "Sympathique se dit *friendly* ou *nice*.",
+          "example": "Awa was very sympathetic when I lost my job.",
+          "translation": "Awa a été très compréhensive quand j’ai perdu mon emploi."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Location",
+          "notWord": "location",
+          "meaning": "Emplacement. Lieu.",
+          "trap": "Louer un logement se dit *to rent*.",
+          "example": "The hotel is in a great location.",
+          "translation": "L’hôtel est très bien situé."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Journey",
+          "notWord": "journée",
+          "meaning": "Trajet. Voyage.",
+          "trap": "Une journée se dit *a day*.",
+          "example": "The journey to school takes an hour.",
+          "translation": "Le trajet jusqu’à l’école prend une heure."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Fabric",
+          "notWord": "fabrique",
+          "meaning": "Tissu. Étoffe.",
+          "trap": "Une fabrique se dit *a factory*.",
+          "example": "Fatou bought some colourful fabric at the market.",
+          "translation": "Fatou a acheté du tissu coloré au marché."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Lequel te piégeait ?",
+          "body": "Dis-le en commentaire, puis écris une phrase en anglais avec ce mot.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "slug": "did-you-see",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #grammaire #wordhabit",
+      "caption": "Quiz du jour 👀\n\nLaquelle est correcte ?\nA. Have you seen Awa yesterday?\nB. Did you saw Awa yesterday?\nC. Did you see Awa yesterday?\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : C, Did you see Awa yesterday? Avec yesterday, on emploie le prétérit, pas le present perfect, et après did le verbe reste à la base : see, pas saw.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Laquelle est correcte ?",
+          "options": [
+            "Have you seen Awa yesterday?",
+            "Did you saw Awa yesterday?",
+            "Did you see Awa yesterday?"
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "slug": "postpone",
+      "series": "Le mot de la semaine",
+      "hashtags": "#anglais #motdelasemaine #vocabulaire #wordhabit",
+      "caption": "Le mot de la semaine : postpone 📅\n\nIl veut dire « reporter », remettre à plus tard.\nWe had to postpone the meeting until Friday.\n\nLe piège : to report ne veut pas dire « reporter » mais « signaler, rendre compte ».\n\n💬 À toi : écris une phrase avec postpone en commentaire. On répond à chacune.",
+      "slides": [
+        {
+          "type": "word",
+          "kicker": "Le mot de la semaine",
+          "word": "Postpone",
+          "phonetic": "/pəʊstˈpəʊn/",
+          "pos": "verbe",
+          "meaning": "Reporter. Remettre à plus tard.",
+          "example": "We had to postpone the meeting until Friday.",
+          "translation": "Nous avons dû reporter la réunion à vendredi.",
+          "trap": "Ne dis pas ~report~ : *to report* veut dire « signaler, rendre compte ».",
+          "prompt": "Écris une phrase avec *postpone* en commentaire. On répond à chacune.",
+          "ara": "pleased"
+        }
+      ]
+    }
+  ]
+}
