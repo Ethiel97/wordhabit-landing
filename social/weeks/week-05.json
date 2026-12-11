@@ -1,0 +1,287 @@
+{
+  "week": 5,
+  "campaign": "anglais_fr",
+  "startDate": "2026-12-15",
+  "publishTimeUtc": "13:00",
+  "linkPlacement": "caption",
+  "posts": [
+    {
+      "day": 1,
+      "slug": "en-entretien",
+      "series": "Anglais au travail",
+      "hashtags": "#anglais #anglaisprofessionnel #entretien #wordhabit",
+      "caption": "Un entretien d’embauche en anglais et tu ne sais pas quoi dire ? 💼\n\nVoici 6 phrases naturelles pour te présenter, parler de toi et poser tes questions 👆\n\n💬 À toi : laquelle vas-tu préparer en premier ? Dis-le en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Anglais au travail",
+          "title": "6 phrases pour ton prochain *entretien* d’embauche",
+          "subtitle": "Pour te présenter, parler de toi et poser tes questions.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Thank you for having me.",
+          "meaning": "Merci de me recevoir.",
+          "example": "Thank you for having me today.",
+          "translation": "Merci de me recevoir aujourd’hui."
+        },
+        {
+          "type": "phrase",
+          "phrase": "I’m currently working as…",
+          "meaning": "Je travaille actuellement comme…",
+          "example": "I’m currently working as an accountant in Abidjan.",
+          "translation": "Je travaille actuellement comme comptable à Abidjan."
+        },
+        {
+          "type": "phrase",
+          "phrase": "One of my strengths is…",
+          "meaning": "L’un de mes points forts est…",
+          "example": "One of my strengths is staying calm under pressure.",
+          "translation": "L’un de mes points forts, c’est de rester calme sous pression."
+        },
+        {
+          "type": "phrase",
+          "phrase": "I’m looking for a new challenge.",
+          "meaning": "Je cherche un nouveau défi.",
+          "example": "I enjoy my job, but I’m looking for a new challenge.",
+          "translation": "J’aime mon travail, mais je cherche un nouveau défi."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Could you tell me more about the team?",
+          "meaning": "Pourriez-vous m’en dire plus sur l’équipe ?",
+          "example": "Could you tell me more about the team I’d be working with?",
+          "translation": "Pourriez-vous m’en dire plus sur l’équipe avec laquelle je travaillerais ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "What are the next steps?",
+          "meaning": "Quelles sont les prochaines étapes ?",
+          "example": "Thank you for your time. What are the next steps?",
+          "translation": "Merci de votre temps. Quelles sont les prochaines étapes ?"
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Laquelle vas-tu préparer ?",
+          "body": "Écris en commentaire la phrase que tu utiliseras à ton prochain entretien.",
+          "footer": "Enregistre ce post pour ton prochain entretien."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "slug": "on-my-way",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #expressions #wordhabit",
+      "caption": "Quiz du jour 🚶\n\nQue veut dire « I’m on my way » ?\nA. J’arrive, je suis en route.\nB. Je fais à ma manière.\nC. Je te bloque le passage.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : A, j’arrive, je suis en route. « À ma manière » se dit my way, et « je te bloque le passage » se dit I’m in your way.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Que veut dire « I’m on my way » ?",
+          "options": [
+            "J’arrive, je suis en route.",
+            "Je fais à ma manière.",
+            "Je te bloque le passage."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "slug": "bad",
+      "series": "Vocabulaire précis",
+      "hashtags": "#anglais #vocabulaire #apprendrelanglais #wordhabit",
+      "caption": "Bad traffic, bad mango, bad sound… Et si tu disais mieux ? 💡\n\nBad n’est pas faux, mais il reste vague. Un mot précis dit exactement ce qui ne va pas.\n\nVoici 5 mots à utiliser à la place 👆\n\n💬 À toi : décris ta journée d’hier en anglais en commentaire, sans utiliser bad.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Vocabulaire précis",
+          "title": "Remplace *bad* par le mot juste",
+          "subtitle": "Selon ce qui ne va pas, l’anglais a un mot plus précis. En voici 5.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Awful",
+          "meaning": "Affreux, horrible. Plutôt que *very bad*.",
+          "example": "The traffic was awful this morning.",
+          "translation": "La circulation était affreuse ce matin."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Rotten",
+          "meaning": "Pourri. Plutôt que *bad* pour un fruit.",
+          "example": "Throw away that mango, it’s rotten.",
+          "translation": "Jette cette mangue, elle est pourrie."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Poor",
+          "meaning": "Médiocre. Plutôt que *bad* pour une qualité.",
+          "example": "The sound on Yao’s call was poor.",
+          "translation": "Le son de l’appel de Yao était de mauvaise qualité."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Naughty",
+          "meaning": "Vilain, désobéissant. Plutôt que *bad* pour un enfant.",
+          "example": "The twins were naughty and hid my keys.",
+          "translation": "Les jumeaux ont fait des bêtises et ont caché mes clés."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Severe",
+          "meaning": "Violent, grave. Plutôt que *bad* pour une tempête.",
+          "example": "There was a severe storm last night.",
+          "translation": "Il y a eu une violente tempête hier soir."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Ta journée d’hier ?",
+          "body": "Décris-la en anglais en commentaire, sans utiliser ~bad~.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "slug": "used-to",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #grammaire #wordhabit",
+      "caption": "Quiz du jour ⏰\n\nLaquelle est correcte ?\nA. I’m used to wake up early.\nB. I’m used to waking up early.\nC. I’m use to waking up early.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, I’m used to waking up early, j’ai l’habitude de me lever tôt. Après be used to, le verbe prend -ing ; I used to wake up early, sans be, veut dire « avant, je me levais tôt ».",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Laquelle est correcte ?",
+          "options": [
+            "I’m used to wake up early.",
+            "I’m used to waking up early.",
+            "I’m use to waking up early."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "slug": "expressions-3",
+      "series": "Expressions idiomatiques",
+      "hashtags": "#anglais #expressions #vocabulaire #wordhabit",
+      "caption": "Il pleut des cordes, tu me fais marcher… L’anglais a ses propres images ☔\n\nVoici 5 expressions très courantes, avec leur sens, un exemple et leur équivalent en français 👆\n\n💬 À toi : laquelle préfères-tu ? Écris une phrase avec elle en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Expressions idiomatiques",
+          "title": "5 expressions anglaises qu’on entend *partout*",
+          "subtitle": "Leur sens, un exemple et leur équivalent en français.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Call it a day",
+          "meaning": "S’arrêter là pour aujourd’hui.",
+          "example": "It’s already 7 pm. Let’s call it a day.",
+          "translation": "Il est déjà 19 h. Arrêtons-nous là pour aujourd’hui."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Get cold feet",
+          "meaning": "Prendre peur au dernier moment. Se dégonfler.",
+          "example": "Kofi got cold feet just before his speech.",
+          "translation": "Kofi s’est dégonflé juste avant son discours."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Keep an eye on",
+          "meaning": "Surveiller. Garder un œil sur, comme en français.",
+          "example": "Can you keep an eye on my bag for a minute?",
+          "translation": "Tu peux surveiller mon sac une minute ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "It’s raining cats and dogs",
+          "meaning": "Il pleut très fort. Il pleut des cordes.",
+          "example": "Take an umbrella, it’s raining cats and dogs.",
+          "translation": "Prends un parapluie, il pleut des cordes."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Pull someone’s leg",
+          "meaning": "Faire marcher quelqu’un, pour plaisanter.",
+          "example": "Relax, Awa, I’m just pulling your leg.",
+          "translation": "Détends-toi, Awa, je te fais juste marcher."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Laquelle préfères-tu ?",
+          "body": "Écris en commentaire une phrase en anglais avec l’expression de ton choix.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "slug": "i-miss-it",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #vocabulaire #wordhabit",
+      "caption": "Quiz du jour 💭\n\nComment dit-on « ça me manque » en anglais ?\nA. It misses me.\nB. It lacks me.\nC. I miss it.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : C, I miss it. L’anglais inverse la phrase : la personne qui ressent le manque est le sujet. It misses me voudrait dire que c’est toi qui manques à la chose, et it lacks me ne se dit pas.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Comment dit-on « ça me manque » en anglais ?",
+          "options": [
+            "It misses me.",
+            "It lacks me.",
+            "I miss it."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "slug": "afford",
+      "series": "Le mot de la semaine",
+      "hashtags": "#anglais #motdelasemaine #vocabulaire #wordhabit",
+      "caption": "Le mot de la semaine : afford 💰\n\nIl veut dire « avoir les moyens de », « pouvoir se permettre ».\nI can’t afford a new phone this month.\n\nLe piège : pas de of après afford. On dit afford something ou afford to do something, pas afford of.\n\n💬 À toi : écris une phrase avec afford en commentaire. On répond à chacune.",
+      "slides": [
+        {
+          "type": "word",
+          "kicker": "Le mot de la semaine",
+          "word": "Afford",
+          "phonetic": "/əˈfɔːd/",
+          "pos": "verbe",
+          "meaning": "Avoir les moyens de. Pouvoir se permettre.",
+          "example": "I can’t afford a new phone this month.",
+          "translation": "Je n’ai pas les moyens d’acheter un nouveau téléphone ce mois-ci.",
+          "trap": "Pas de ~of~ après *afford* : on dit *afford something* ou *afford to do something*.",
+          "prompt": "Écris une phrase avec *afford* en commentaire. On répond à chacune.",
+          "ara": "pleased"
+        }
+      ]
+    }
+  ]
+}
