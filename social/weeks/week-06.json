@@ -1,0 +1,297 @@
+{
+  "week": 6,
+  "campaign": "anglais_fr",
+  "startDate": "2026-12-22",
+  "publishTimeUtc": "13:00",
+  "linkPlacement": "caption",
+  "posts": [
+    {
+      "day": 1,
+      "slug": "faux-amis-4",
+      "series": "Faux amis",
+      "hashtags": "#anglais #fauxamis #vocabulaire #wordhabit",
+      "caption": "Tu connais ces mots… ou tu crois les connaître ? 👀\n\nDemand ≠ demander\nRest ≠ rester\nNovel ≠ nouvelle\nInjure ≠ injurier\nRaisin ≠ raisin\n\nLe vrai sens de chacun est dans le post 👆\n\n💬 À toi : lequel te piégeait ? Écris une phrase en anglais avec lui en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Faux amis",
+          "title": "5 faux amis à ne plus *confondre*",
+          "subtitle": "Ils ressemblent au français. Leur sens, lui, est différent.",
+          "ara": "curious"
+        },
+        {
+          "type": "falsefriend",
+          "word": "Demand",
+          "notWord": "demander",
+          "meaning": "Exiger. Réclamer fermement.",
+          "trap": "Demander se dit *to ask*.",
+          "example": "The customers demanded a refund.",
+          "translation": "Les clients ont exigé un remboursement."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Rest",
+          "notWord": "rester",
+          "meaning": "Se reposer.",
+          "trap": "Rester quelque part se dit *to stay*.",
+          "example": "You look tired, Awa. You should rest.",
+          "translation": "Tu as l’air fatiguée, Awa. Tu devrais te reposer."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Novel",
+          "notWord": "nouvelle",
+          "meaning": "Roman.",
+          "trap": "Une nouvelle, au sens de récit court, se dit *a short story*.",
+          "example": "Kofi is reading a novel about a fisherman.",
+          "translation": "Kofi lit un roman sur un pêcheur."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Injure",
+          "notWord": "injurier",
+          "meaning": "Blesser.",
+          "trap": "Injurier se dit *to insult*.",
+          "example": "Two players were injured during the match.",
+          "translation": "Deux joueurs ont été blessés pendant le match."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Raisin",
+          "notWord": "raisin",
+          "meaning": "Raisin sec.",
+          "trap": "Le raisin frais se dit *grapes*.",
+          "example": "Fatou added raisins to the cake.",
+          "translation": "Fatou a ajouté des raisins secs au gâteau."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Lequel te piégeait ?",
+          "body": "Dis-le en commentaire, puis écris une phrase en anglais avec ce mot.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "slug": "told-me",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #grammaire #wordhabit",
+      "caption": "Quiz du jour 🗣️\n\nLaquelle est correcte ?\nA. He said me the truth.\nB. He told to me the truth.\nC. He told me the truth.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : C, he told me the truth, il m’a dit la vérité. Après tell, la personne vient directement, sans to ; avec say, il faut to : he said hello to me.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Laquelle est correcte ?",
+          "options": [
+            "He said me the truth.",
+            "He told to me the truth.",
+            "He told me the truth."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "slug": "au-telephone",
+      "series": "Anglais au travail",
+      "hashtags": "#anglais #anglaisprofessionnel #telephone #wordhabit",
+      "caption": "Le téléphone sonne, et ton interlocuteur parle anglais. Que dis-tu ? 📞\n\nVoici 6 phrases simples pour te présenter, faire patienter et prendre un message 👆\n\n💬 À toi : laquelle te serait la plus utile ? Dis-le en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Anglais au travail",
+          "title": "6 phrases pour un *appel* en anglais",
+          "subtitle": "Pour te présenter, faire patienter et prendre un message.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "This is Amina speaking.",
+          "meaning": "Amina à l’appareil.",
+          "example": "Good morning, this is Amina speaking.",
+          "translation": "Bonjour, Amina à l’appareil."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Could I speak to…?",
+          "meaning": "Pourrais-je parler à… ?",
+          "example": "Could I speak to the manager, please?",
+          "translation": "Pourrais-je parler au responsable, s’il vous plaît ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Could you hold on a moment?",
+          "meaning": "Pouvez-vous patienter un instant ?",
+          "example": "Could you hold on a moment? I’ll check.",
+          "translation": "Pouvez-vous patienter un instant ? Je vais vérifier."
+        },
+        {
+          "type": "phrase",
+          "phrase": "You’re breaking up.",
+          "meaning": "Ça coupe, je vous entends mal.",
+          "example": "Sorry, you’re breaking up. Could you say that again?",
+          "translation": "Désolé, ça coupe. Pourriez-vous répéter ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Can I take a message?",
+          "meaning": "Puis-je prendre un message ?",
+          "example": "Koffi is out of the office. Can I take a message?",
+          "translation": "Koffi n’est pas au bureau. Puis-je prendre un message ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "I’ll call you back.",
+          "meaning": "Je vous rappelle.",
+          "example": "I’ll call you back in ten minutes.",
+          "translation": "Je vous rappelle dans dix minutes."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Laquelle te serait utile ?",
+          "body": "Écris en commentaire la phrase que tu utiliseras à ton prochain appel.",
+          "footer": "Enregistre ce post pour ton prochain appel."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "slug": "sleepy",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #vocabulaire #wordhabit",
+      "caption": "Quiz du jour 😴\n\nComment dit-on « j’ai sommeil » en anglais ?\nA. I’m sleepy.\nB. I have sleep.\nC. I’m asleep.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : A, I’m sleepy. Là où le français dit « avoir sommeil », l’anglais emploie be. I’m asleep veut dire « je dors », et I have sleep ne se dit pas.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Comment dit-on « j’ai sommeil » en anglais ?",
+          "options": [
+            "I’m sleepy.",
+            "I have sleep.",
+            "I’m asleep."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "slug": "some-advice",
+      "series": "Erreurs fréquentes",
+      "hashtags": "#anglais #grammaire #apprendrelanglais #wordhabit",
+      "caption": "Tu dis « an advice » pour « un conseil » ? C’est une erreur très fréquente chez les francophones 🙂\n\nEn anglais, advice est indénombrable : pas de an, pas de -s. On dit some advice.\n\nVoici comment compter un conseil, et 3 autres noms qui suivent la même règle 👆\n\n💬 À toi : corrige cette phrase en commentaire.\n« I have an important information for you. »",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Erreur fréquente",
+          "title": "Arrête de dire ~« an advice »~",
+          "subtitle": "Certains noms se comptent en français, mais pas en anglais. Voici la règle et 4 formules utiles.",
+          "ara": "curious"
+        },
+        {
+          "type": "fix",
+          "label": "La règle",
+          "wrong": "Can you give me an advice?",
+          "right": "Can you give me some advice?",
+          "note": "*Advice* est indénombrable : jamais de ~an~ devant, jamais de ~s~ à la fin."
+        },
+        {
+          "type": "phrase",
+          "phrase": "A piece of advice",
+          "meaning": "Un conseil, quand tu veux en compter un seul.",
+          "example": "Let me give you a piece of advice.",
+          "translation": "Laisse-moi te donner un conseil."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Some information",
+          "meaning": "Des informations. Pas de ~s~ en anglais.",
+          "example": "I need some information about the course.",
+          "translation": "J’ai besoin d’informations sur le cours."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Some furniture",
+          "meaning": "Des meubles. Jamais ~furnitures~.",
+          "example": "We bought some furniture for the living room.",
+          "translation": "Nous avons acheté des meubles pour le salon."
+        },
+        {
+          "type": "phrase",
+          "phrase": "How much luggage?",
+          "meaning": "Combien de bagages ? Jamais ~luggages~.",
+          "example": "How much luggage do you have, Yao?",
+          "translation": "Tu as combien de bagages, Yao ?"
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Corrige cette phrase",
+          "body": "Écris la bonne version en commentaire :\n« ~I have an important information for you.~ »",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "slug": "up-to-you",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #expressions #wordhabit",
+      "caption": "Quiz du jour 🤔\n\nQue veut dire « It’s up to you » ?\nA. C’est pour toi.\nB. C’est à toi de décider.\nC. C’est au-dessus de toi.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, c’est à toi de décider. « C’est pour toi » se dit it’s for you, et « c’est au-dessus de toi » se dit it’s above you.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Que veut dire « It’s up to you » ?",
+          "options": [
+            "C’est pour toi.",
+            "C’est à toi de décider.",
+            "C’est au-dessus de toi."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "slug": "improve",
+      "series": "Le mot de la semaine",
+      "hashtags": "#anglais #motdelasemaine #vocabulaire #wordhabit",
+      "caption": "Le mot de la semaine : improve 📈\n\nIl veut dire « améliorer », mais aussi « s’améliorer ».\nI want to improve my English next year.\n\nLe piège : pour « mon anglais s’améliore », on dit my English is improving, sans itself.\n\n💬 À toi : écris une phrase avec improve en commentaire. On répond à chacune.",
+      "slides": [
+        {
+          "type": "word",
+          "kicker": "Le mot de la semaine",
+          "word": "Improve",
+          "phonetic": "/ɪmˈpruːv/",
+          "pos": "verbe",
+          "meaning": "Améliorer. S’améliorer.",
+          "example": "I want to improve my English next year.",
+          "translation": "Je veux améliorer mon anglais l’année prochaine.",
+          "trap": "« Mon anglais s’améliore » se dit *my English is improving*, sans ~itself~.",
+          "prompt": "Écris une phrase avec *improve* en commentaire. On répond à chacune.",
+          "ara": "pleased"
+        }
+      ]
+    }
+  ]
+}
