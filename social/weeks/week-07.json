@@ -1,0 +1,280 @@
+{
+  "week": 7,
+  "campaign": "anglais_fr",
+  "startDate": "2026-12-29",
+  "publishTimeUtc": "13:00",
+  "linkPlacement": "caption",
+  "posts": [
+    {
+      "day": 1,
+      "slug": "expressions-4",
+      "series": "Expressions idiomatiques",
+      "hashtags": "#anglais #expressions #vocabulaire #wordhabit",
+      "caption": "Une nouvelle année arrive, et l’anglais a de belles expressions pour parler de nouveau départ ✨\n\nVoici 5 expressions courantes pour parler d’efforts et de progrès, avec leur sens et un exemple 👆\n\n💬 À toi : laquelle choisis-tu pour l’année qui vient ? Écris une phrase avec elle en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Expressions idiomatiques",
+          "title": "5 expressions anglaises pour *bien commencer* l’année",
+          "subtitle": "Pour parler de nouveau départ, d’efforts et de progrès.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Turn over a new leaf",
+          "meaning": "Changer de conduite, repartir du bon pied.",
+          "example": "Yao is always on time now. He has turned over a new leaf.",
+          "translation": "Yao est toujours à l’heure maintenant. Il a changé de conduite."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Start from scratch",
+          "meaning": "Repartir de zéro.",
+          "example": "I lost the file, so I had to start from scratch.",
+          "translation": "J’ai perdu le fichier, alors j’ai dû repartir de zéro."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Get the hang of it",
+          "meaning": "Prendre le coup de main.",
+          "example": "Driving is hard at first, but you’ll get the hang of it.",
+          "translation": "Conduire est difficile au début, mais tu prendras le coup de main."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Practice makes perfect",
+          "meaning": "C’est en forgeant qu’on devient forgeron.",
+          "example": "Keep speaking English, Awa. Practice makes perfect.",
+          "translation": "Continue à parler anglais, Awa. C’est en forgeant qu’on devient forgeron."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Go the extra mile",
+          "meaning": "Faire plus que ce qui est demandé.",
+          "example": "Fatou always goes the extra mile for her customers.",
+          "translation": "Fatou en fait toujours un peu plus pour ses clients."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Laquelle choisis-tu ?",
+          "body": "Écris en commentaire une phrase en anglais avec l’expression de ton choix.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "slug": "take-an-exam",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #vocabulaire #wordhabit",
+      "caption": "Quiz du jour 📝\n\nComment dit-on « passer un examen » en anglais ?\nA. Pass an exam.\nB. Take an exam.\nC. Spend an exam.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, take an exam. Attention, pass an exam veut dire « réussir un examen ». Et spend, c’est passer du temps ou dépenser de l’argent.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Comment dit-on « passer un examen » en anglais ?",
+          "options": [
+            "Pass an exam.",
+            "Take an exam.",
+            "Spend an exam."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "slug": "what-do-you-call",
+      "series": "Erreurs fréquentes",
+      "hashtags": "#anglais #grammaire #apprendrelanglais #wordhabit",
+      "caption": "Tu cherches le nom d’un objet et tu demandes « How do you call this? » ? C’est une erreur très fréquente chez les francophones 🙂\n\nEn français, on dit « comment ». En anglais, avec call, on dit what : What do you call this?\n\nVoici la règle et 4 questions utiles quand un mot te manque 👆\n\n💬 À toi : corrige cette phrase en commentaire.\n« How do you call this fruit? »",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Erreur fréquente",
+          "title": "Arrête de dire ~« How do you call this? »~",
+          "subtitle": "Voici la règle et 4 questions utiles quand un mot te manque.",
+          "ara": "curious"
+        },
+        {
+          "type": "fix",
+          "label": "La règle",
+          "wrong": "How do you call this in English?",
+          "right": "What do you call this in English?",
+          "note": "Pour demander le nom d’une chose avec *call*, l’anglais emploie *what*, pas ~how~."
+        },
+        {
+          "type": "phrase",
+          "phrase": "How do you say… in English?",
+          "meaning": "Comment dit-on… en anglais ? Avec *say*, *how* est juste.",
+          "example": "How do you say “bonjour” in English?",
+          "translation": "Comment dit-on « bonjour » en anglais ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "What does it mean?",
+          "meaning": "Qu’est-ce que ça veut dire ?",
+          "example": "I don’t know this word. What does it mean?",
+          "translation": "Je ne connais pas ce mot. Qu’est-ce que ça veut dire ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "How do you spell that?",
+          "meaning": "Comment ça s’écrit ?",
+          "example": "Your name is Koffi? How do you spell that?",
+          "translation": "Tu t’appelles Koffi ? Comment ça s’écrit ?"
+        },
+        {
+          "type": "phrase",
+          "phrase": "How do you pronounce it?",
+          "meaning": "Comment ça se prononce ?",
+          "example": "I can read this word, but how do you pronounce it?",
+          "translation": "J’arrive à lire ce mot, mais comment ça se prononce ?"
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Corrige cette phrase",
+          "body": "Écris la bonne version en commentaire :\n« ~How do you call this fruit?~ »",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "slug": "changed-my-mind",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #expressions #wordhabit",
+      "caption": "Bonne année ! En anglais : Happy New Year! 🎉\n\nQuiz du jour 🤔\n\nQue veut dire « I changed my mind » ?\nA. J’ai changé de vie.\nB. J’ai perdu la tête.\nC. J’ai changé d’avis.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : C, j’ai changé d’avis. « J’ai changé de vie » se dit I changed my life, et « j’ai perdu la tête » se dit I lost my mind.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Que veut dire « I changed my mind » ?",
+          "options": [
+            "J’ai changé de vie.",
+            "J’ai perdu la tête.",
+            "J’ai changé d’avis."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "slug": "caractere",
+      "series": "Vocabulaire précis",
+      "hashtags": "#anglais #vocabulaire #apprendrelanglais #wordhabit",
+      "caption": "Sociable, timide, têtu… Comment décris-tu tes proches en anglais ? 💡\n\nVoici 5 adjectifs courants pour parler du caractère de quelqu’un, avec un exemple pour chacun 👆\n\n💬 À toi : lequel te ressemble le plus ? Réponds en anglais en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Vocabulaire précis",
+          "title": "5 mots pour décrire un *caractère*",
+          "subtitle": "Pour parler de toi, de tes amis et de ta famille avec précision.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Outgoing",
+          "meaning": "Sociable, qui va facilement vers les autres.",
+          "example": "Kofi is very outgoing. He talks to everyone.",
+          "translation": "Kofi est très sociable. Il parle à tout le monde."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Shy",
+          "meaning": "Timide.",
+          "example": "I was shy at school, but not any more.",
+          "translation": "J’étais timide à l’école, mais plus maintenant."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Stubborn",
+          "meaning": "Têtu.",
+          "example": "My brother is so stubborn. He never listens.",
+          "translation": "Mon frère est tellement têtu. Il n’écoute jamais."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Easy-going",
+          "meaning": "Facile à vivre, décontracté.",
+          "example": "Our neighbours are easy-going and friendly.",
+          "translation": "Nos voisins sont faciles à vivre et sympathiques."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Thoughtful",
+          "meaning": "Attentionné, qui pense aux autres.",
+          "example": "Amina called to wish me luck. She’s so thoughtful.",
+          "translation": "Amina a appelé pour me souhaiter bonne chance. Elle est si attentionnée."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Et toi ?",
+          "body": "Réponds en anglais en commentaire, avec l’un de ces mots :\n« *What are you like?* » (Comment es-tu, de caractère ?)",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "slug": "married-to",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #grammaire #wordhabit",
+      "caption": "Quiz du jour 💍\n\nLaquelle est correcte ?\nA. Awa is married with a doctor.\nB. Awa is married to a doctor.\nC. Awa married with a doctor.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, Awa is married to a doctor. Le français dit « mariée avec », l’anglais dit married to. Et le verbe marry se construit sans préposition : Awa married a doctor.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Laquelle est correcte ?",
+          "options": [
+            "Awa is married with a doctor.",
+            "Awa is married to a doctor.",
+            "Awa married with a doctor."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "slug": "habit",
+      "series": "Le mot de la semaine",
+      "hashtags": "#anglais #motdelasemaine #vocabulaire #wordhabit",
+      "caption": "Le mot de la semaine : habit 🌱\n\nIl veut dire « habitude ».\nReading every morning is a good habit.\n\nLe piège : habits, au pluriel, veut dire « habitudes ». Pour les vêtements, on dit clothes.\n\n💬 À toi : quelle bonne habitude veux-tu prendre cette année ? Écris une phrase avec habit en commentaire. On répond à chacune.",
+      "slides": [
+        {
+          "type": "word",
+          "kicker": "Le mot de la semaine",
+          "word": "Habit",
+          "phonetic": "/ˈhæb.ɪt/",
+          "pos": "nom",
+          "meaning": "Habitude.",
+          "example": "Reading every morning is a good habit.",
+          "translation": "Lire tous les matins est une bonne habitude.",
+          "trap": "*Habits* veut dire « habitudes ». Les vêtements se disent *clothes*.",
+          "prompt": "Écris une phrase avec *habit* en commentaire. On répond à chacune.",
+          "ara": "pleased"
+        }
+      ]
+    }
+  ]
+}
