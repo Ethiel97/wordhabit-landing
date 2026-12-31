@@ -222,6 +222,19 @@
       "appStore": "Télécharger dans l’App Store"
     }
   },
+  "challenge": {
+    "eyebrow": "Un ami te lance un défi",
+    "eyebrowFrom": "{name} te lance un défi",
+    "optionsAria": "Sens possibles",
+    "right": "Bravo, c’est bien ça.",
+    "wrong": "Pas tout à fait. Le bon sens est surligné.",
+    "ctaTitle": "Un mot comme celui-ci, chaque jour.",
+    "forward": "Défier quelqu’un d’autre",
+    "forwardText": "Petit défi : sais-tu ce que veut dire « {term} » ? {link}",
+    "ogTeaser": "Sais-tu ce qu’il veut dire ? Touche pour répondre.",
+    "ogEyebrow": "Défi du mot",
+    "ogCta": "Relever le défi"
+  },
   "pro": {
     "seo": {
       "title": "Wordhabit Pro — Allez plus loin. Sans limite.",
