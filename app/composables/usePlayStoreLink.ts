@@ -11,7 +11,7 @@
  * `shared_word`. Our labels only fill the gaps.
  */
 export function usePlayStoreLink(
-  context: 'landing' | 'word_page' | 'pro_page',
+  context: 'landing' | 'word_page' | 'pro_page' | 'challenge',
   wordId?: Ref<string | undefined> | string,
   placement: Ref<'inline' | 'sticky'> | 'inline' | 'sticky' = 'inline',
 ) {

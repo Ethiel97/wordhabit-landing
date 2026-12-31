@@ -230,6 +230,19 @@
       "appStore": "Im App Store herunterladen"
     }
   },
+  "challenge": {
+    "eyebrow": "Ein Freund fordert dich heraus",
+    "eyebrowFrom": "{name} fordert dich heraus",
+    "optionsAria": "Mögliche Bedeutungen",
+    "right": "Gut gemacht, genau das.",
+    "wrong": "Nicht ganz. Die richtige Bedeutung ist markiert.",
+    "ctaTitle": "Jeden Tag ein Wort wie dieses.",
+    "forward": "Jemand anderen herausfordern",
+    "forwardText": "Kleine Challenge: Weißt du, was „{term}“ bedeutet? {link}",
+    "ogTeaser": "Weißt du, was es bedeutet? Tippe, um zu antworten.",
+    "ogEyebrow": "Wort-Challenge",
+    "ogCta": "Challenge annehmen"
+  },
   "pro": {
     "seo": {
       "title": "Wordhabit Pro – Mehr Sprachen, mehr Übungen",

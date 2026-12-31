@@ -222,6 +222,19 @@
       "appStore": "Consíguelo en el App Store"
     }
   },
+  "challenge": {
+    "eyebrow": "Un amigo te reta",
+    "eyebrowFrom": "{name} te reta",
+    "optionsAria": "Significados posibles",
+    "right": "¡Bien hecho, es ese!",
+    "wrong": "No exactamente. El significado correcto está resaltado.",
+    "ctaTitle": "Una palabra como esta, cada día.",
+    "forward": "Retar a otra persona",
+    "forwardText": "Pequeño reto: ¿sabes qué significa «{term}»? {link}",
+    "ogTeaser": "¿Sabes qué significa? Toca para responder.",
+    "ogEyebrow": "Reto de palabra",
+    "ogCta": "Acepta el reto"
+  },
   "pro": {
     "seo": {
       "title": "Wordhabit Pro — Llega más lejos. Sin límites.",

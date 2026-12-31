@@ -1,6 +1,6 @@
 <script setup lang="ts">
 const props = withDefaults(defineProps<{
-  context: 'landing' | 'word_page' | 'pro_page'
+  context: 'landing' | 'word_page' | 'pro_page' | 'challenge'
   center?: boolean
   light?: boolean
   wordId?: string
@@ -19,7 +19,7 @@ const config = useRuntimeConfig()
 const {t, locale} = useI18n()
 const {trackStoreClick} = useAnalytics()
 const heroVariant = useHeroVariant()
-const isWordPage = computed(() => props.context === 'word_page')
+const isWordPage = computed(() => props.context === 'word_page' || props.context === 'challenge')
 const playStoreUrl = usePlayStoreLink(
   props.context,
   toRef(props, 'wordId'),

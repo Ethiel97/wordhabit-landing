@@ -222,6 +222,19 @@
       "appStore": "Download on the App Store"
     }
   },
+  "challenge": {
+    "eyebrow": "A friend challenges you",
+    "eyebrowFrom": "{name} challenges you",
+    "optionsAria": "Possible meanings",
+    "right": "Well done, that’s the one.",
+    "wrong": "Not quite. The right meaning is highlighted.",
+    "ctaTitle": "A word like this, every day.",
+    "forward": "Challenge someone else",
+    "forwardText": "Quick challenge: do you know what “{term}” means? {link}",
+    "ogTeaser": "Do you know what it means? Tap to answer.",
+    "ogEyebrow": "Word challenge",
+    "ogCta": "Take the challenge"
+  },
   "pro": {
     "seo": {
       "title": "Wordhabit Pro — Go deeper. No limits.",

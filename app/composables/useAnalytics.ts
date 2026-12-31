@@ -1,7 +1,7 @@
 import type {PostHog} from 'posthog-js'
 
 type StoreName = 'play_store' | 'app_store'
-type StoreClickContext = 'word_page' | 'landing' | 'pro_page'
+type StoreClickContext = 'word_page' | 'landing' | 'pro_page' | 'challenge'
 type StoreClickPlacement = 'inline' | 'sticky'
 
 /**
@@ -38,5 +38,23 @@ export function useAnalytics() {
     client?.capture('ios notify submitted')
   }
 
-  return {trackStoreClick, trackIosNotifySubmitted}
+  function trackChallengeViewed(wordId: string, hasSender: boolean) {
+    client?.capture('challenge viewed', {word_id: wordId, has_sender: hasSender})
+  }
+
+  function trackChallengeAnswered(wordId: string, correct: boolean) {
+    client?.capture('challenge answered', {word_id: wordId, correct})
+  }
+
+  function trackChallengeForwarded(wordId: string) {
+    client?.capture('challenge forwarded', {word_id: wordId})
+  }
+
+  return {
+    trackStoreClick,
+    trackIosNotifySubmitted,
+    trackChallengeViewed,
+    trackChallengeAnswered,
+    trackChallengeForwarded,
+  }
 }
