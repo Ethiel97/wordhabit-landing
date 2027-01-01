@@ -1,0 +1,297 @@
+{
+  "week": 8,
+  "campaign": "anglais_fr",
+  "startDate": "2027-01-05",
+  "publishTimeUtc": "13:00",
+  "linkPlacement": "caption",
+  "posts": [
+    {
+      "day": 1,
+      "slug": "en-presentation",
+      "series": "Anglais au travail",
+      "hashtags": "#anglais #anglaisprofessionnel #presentation #wordhabit",
+      "caption": "Tu dois faire une présentation en anglais ? Quelques phrases bien choisies suffisent à guider ton public 🎤\n\nEn voici 6, du mot d’accueil à la conclusion, avec un exemple pour chacune 👆\n\n💬 À toi : laquelle utiliseras-tu en premier ? Dis-le en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Anglais au travail",
+          "title": "6 phrases pour réussir ta *présentation*",
+          "subtitle": "Pour accueillir ton public, enchaîner tes idées et conclure.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Thank you all for coming.",
+          "meaning": "Merci à tous d’être venus.",
+          "example": "Good morning, everyone. Thank you all for coming.",
+          "translation": "Bonjour à tous. Merci à tous d’être venus."
+        },
+        {
+          "type": "phrase",
+          "phrase": "I’m going to talk about…",
+          "meaning": "Je vais vous parler de…",
+          "example": "Today, I’m going to talk about our new project.",
+          "translation": "Aujourd’hui, je vais vous parler de notre nouveau projet."
+        },
+        {
+          "type": "phrase",
+          "phrase": "As you can see on this slide…",
+          "meaning": "Comme vous le voyez sur cette diapositive…",
+          "example": "As you can see on this slide, sales went up in June.",
+          "translation": "Comme vous le voyez sur cette diapositive, les ventes ont augmenté en juin."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Let’s move on to…",
+          "meaning": "Passons à…",
+          "example": "Let’s move on to the next point.",
+          "translation": "Passons au point suivant."
+        },
+        {
+          "type": "phrase",
+          "phrase": "To sum up…",
+          "meaning": "Pour résumer…",
+          "example": "To sum up, we need more time and a bigger team.",
+          "translation": "Pour résumer, il nous faut plus de temps et une équipe plus grande."
+        },
+        {
+          "type": "phrase",
+          "phrase": "I’ll take questions at the end.",
+          "meaning": "Je répondrai aux questions à la fin.",
+          "example": "My talk will last ten minutes. I’ll take questions at the end.",
+          "translation": "Mon exposé durera dix minutes. Je répondrai aux questions à la fin."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Laquelle vas-tu utiliser ?",
+          "body": "Écris en commentaire la première phrase de ta prochaine présentation, en anglais.",
+          "footer": "Enregistre ce post pour ta prochaine présentation."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "slug": "listen-to",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #grammaire #wordhabit",
+      "caption": "Quiz du jour 🎧\n\nLaquelle est correcte ?\nA. I listen music every day.\nB. I listen at music every day.\nC. I listen to music every day.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : C, I listen to music every day. En français, on écoute quelque chose, sans préposition. En anglais, listen a besoin de to devant ce qu’on écoute : listen to me, listen to the radio.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Laquelle est correcte ?",
+          "options": [
+            "I listen music every day.",
+            "I listen at music every day.",
+            "I listen to music every day."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "slug": "faux-amis-5",
+      "series": "Faux amis",
+      "hashtags": "#anglais #fauxamis #vocabulaire #wordhabit",
+      "caption": "Ces mots te semblent familiers ? Regarde-les de plus près 👀\n\nSurname ≠ surnom\nResume ≠ résumer\nHazard ≠ hasard\nVersatile ≠ versatile\nLarge ≠ large\n\nLe vrai sens de chacun est dans le post 👆\n\n💬 À toi : lequel te piégeait ? Écris une phrase en anglais avec lui en commentaire.",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Faux amis",
+          "title": "5 faux amis qui ont l’air *faciles*",
+          "subtitle": "Ils s’écrivent presque comme en français. Leur sens est différent.",
+          "ara": "curious"
+        },
+        {
+          "type": "falsefriend",
+          "word": "Surname",
+          "notWord": "surnom",
+          "meaning": "Nom de famille.",
+          "trap": "Un surnom se dit *a nickname*.",
+          "example": "Please write your first name and your surname.",
+          "translation": "Écrivez votre prénom et votre nom de famille, s’il vous plaît."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Resume",
+          "notWord": "résumer",
+          "meaning": "Reprendre, après une pause.",
+          "trap": "Résumer se dit *to summarise*.",
+          "example": "The meeting will resume at 2 p.m.",
+          "translation": "La réunion reprendra à 14 h."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Hazard",
+          "notWord": "hasard",
+          "meaning": "Danger, risque.",
+          "trap": "Par hasard se dit *by chance*.",
+          "example": "That loose cable is a hazard. Someone could trip.",
+          "translation": "Ce câble qui traîne est un danger. Quelqu’un pourrait trébucher."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Versatile",
+          "notWord": "versatile",
+          "meaning": "Polyvalent. C’est une qualité.",
+          "trap": "Versatile, qui change souvent d’avis, se dit *fickle*.",
+          "example": "Fatou is a versatile actress. She can play any role.",
+          "translation": "Fatou est une actrice polyvalente. Elle peut jouer tous les rôles."
+        },
+        {
+          "type": "falsefriend",
+          "word": "Large",
+          "notWord": "large",
+          "meaning": "Grand.",
+          "trap": "Large se dit *wide*.",
+          "example": "They live in a large house near the market.",
+          "translation": "Ils habitent une grande maison près du marché."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Lequel te piégeait ?",
+          "body": "Dis-le en commentaire, puis écris une phrase en anglais avec ce mot.",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 4,
+      "slug": "lend-me",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #vocabulaire #wordhabit",
+      "caption": "Quiz du jour 🖊️\n\nComment dit-on « prête-moi ton stylo » en anglais ?\nA. Borrow me your pen.\nB. Lend me your pen.\nC. Rent me your pen.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, lend me your pen. Lend, c’est prêter. Borrow, c’est emprunter : can I borrow your pen? Et rent, c’est louer.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Comment dit-on « prête-moi ton stylo » en anglais ?",
+          "options": [
+            "Borrow me your pen.",
+            "Lend me your pen.",
+            "Rent me your pen."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 5,
+      "slug": "look",
+      "series": "Vocabulaire précis",
+      "hashtags": "#anglais #vocabulaire #apprendrelanglais #wordhabit",
+      "caption": "Fixer, jeter un coup d’œil, contempler… Le français a plusieurs verbes pour dire « regarder », et l’anglais aussi 👁️\n\nVoici 5 verbes plus précis que look, avec un exemple pour chacun 👆\n\n💬 À toi : stared ou glanced ? Complète cette phrase en commentaire.\n« Awa … at her phone for an hour. »",
+      "slides": [
+        {
+          "type": "cover",
+          "kicker": "Vocabulaire précis",
+          "title": "Remplace *look* par le mot juste",
+          "subtitle": "5 verbes pour dire comment on regarde.",
+          "ara": "curious"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Stare",
+          "meaning": "Fixer du regard, longuement.",
+          "example": "It’s rude to stare at people.",
+          "translation": "C’est impoli de fixer les gens."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Glance",
+          "meaning": "Jeter un coup d’œil rapide.",
+          "example": "Yao glanced at his watch and stood up.",
+          "translation": "Yao a jeté un coup d’œil à sa montre et s’est levé."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Gaze",
+          "meaning": "Contempler, regarder longuement avec admiration.",
+          "example": "We sat on the beach and gazed at the sea.",
+          "translation": "Assis sur la plage, nous avons contemplé la mer."
+        },
+        {
+          "type": "phrase",
+          "phrase": "Peek",
+          "meaning": "Regarder vite, en cachette.",
+          "example": "Close your eyes and don’t peek!",
+          "translation": "Ferme les yeux et ne regarde pas en cachette !"
+        },
+        {
+          "type": "phrase",
+          "phrase": "Browse",
+          "meaning": "Regarder sans but précis, dans un magasin ou en ligne.",
+          "example": "I don’t need any help, thanks. I’m just browsing.",
+          "translation": "Je n’ai pas besoin d’aide, merci. Je regarde seulement."
+        },
+        {
+          "type": "prompt",
+          "kicker": "À toi",
+          "title": "Stared ou glanced ?",
+          "body": "Complète cette phrase en commentaire :\n« *Awa … at her phone for an hour.* »",
+          "footer": "Enregistre ce post pour le retrouver."
+        },
+        {
+          "type": "cta"
+        }
+      ]
+    },
+    {
+      "day": 6,
+      "slug": "run-out-of",
+      "series": "Quiz du jour",
+      "hashtags": "#anglais #quiz #expressions #wordhabit",
+      "caption": "Quiz du jour 🥛\n\nQue veut dire « We’ve run out of milk » ?\nA. Nous avons renversé le lait.\nB. Nous n’avons plus de lait.\nC. Nous courons acheter du lait.\n\nRéponds A, B ou C en commentaire 👇 La réponse arrive demain.",
+      "answer": "Réponse du quiz d’hier : B, nous n’avons plus de lait. Run out of something, c’est ne plus en avoir, avoir tout utilisé. « Renverser » se dit spill, et « courir », tout seul, se dit run.",
+      "slides": [
+        {
+          "type": "quiz",
+          "kicker": "Quiz du jour",
+          "question": "Que veut dire « We’ve run out of milk » ?",
+          "options": [
+            "Nous avons renversé le lait.",
+            "Nous n’avons plus de lait.",
+            "Nous courons acheter du lait."
+          ],
+          "footer": "Réponds A, B ou C en commentaire",
+          "ara": "curious"
+        }
+      ]
+    },
+    {
+      "day": 7,
+      "slug": "available",
+      "series": "Le mot de la semaine",
+      "hashtags": "#anglais #motdelasemaine #vocabulaire #wordhabit",
+      "caption": "Le mot de la semaine : available 📅\n\nIl veut dire « disponible », pour une personne comme pour une chose.\nAre you available on Friday morning?\n\nLe piège : disposable ressemble à « disponible », mais veut dire « jetable ».\n\n💬 À toi : quand es-tu disponible cette semaine ? Réponds avec available en commentaire. On répond à chacun.",
+      "slides": [
+        {
+          "type": "word",
+          "kicker": "Le mot de la semaine",
+          "word": "Available",
+          "phonetic": "/əˈveɪ.lə.bəl/",
+          "pos": "adjectif",
+          "meaning": "Disponible.",
+          "example": "Are you available on Friday morning?",
+          "translation": "Es-tu disponible vendredi matin ?",
+          "trap": "*Disposable* ne veut pas dire « disponible », mais « jetable ».",
+          "prompt": "Écris une phrase avec *available* en commentaire. On répond à chacune.",
+          "ara": "pleased"
+        }
+      ]
+    }
+  ]
+}
